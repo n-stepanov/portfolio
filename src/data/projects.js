@@ -19,6 +19,17 @@ export const projects = [
     grid: "large-landscape"
   },
   {
+    slug: "ford",
+    title: "FORD",
+    client: "Ford",
+    role: "Original Music",
+    additionalCredit: "with Kirk Stepanov",
+    media: [{ provider: "youtube", url: "https://youtu.be/ZrUx14TaYqA", id: "ZrUx14TaYqA" }],
+    thumbnail: "https://img.youtube.com/vi/ZrUx14TaYqA/maxresdefault.jpg",
+    links: [{ label: "Little Black Book — Ford / Born to Build", url: "https://lbbonline.com/news/Cade-Cunningham-Ford-Detroit" }],
+    grid: "small-landscape"
+  },
+  {
     slug: "dirt-charity",
     title: "DIRT Charity",
     client: "DIRT Charity",
@@ -49,17 +60,6 @@ export const projects = [
     media: [{ provider: "vimeo", url: "https://vimeo.com/1124301529?fl=pl&fe=sh", id: "1124301529" }],
     thumbnail: "https://vumbnail.com/1124301529.jpg",
     grid: "wide"
-  },
-  {
-    slug: "ford",
-    title: "FORD",
-    client: "Ford",
-    role: "Original Music",
-    additionalCredit: "with Kirk Stepanov",
-    media: [{ provider: "youtube", url: "https://youtu.be/ZrUx14TaYqA", id: "ZrUx14TaYqA" }],
-    thumbnail: "https://img.youtube.com/vi/ZrUx14TaYqA/maxresdefault.jpg",
-    links: [{ label: "Little Black Book — Ford / Born to Build", url: "https://lbbonline.com/news/Cade-Cunningham-Ford-Detroit" }],
-    grid: "small-landscape"
   },
   {
     slug: "ekonika-kate-golden",
