@@ -119,7 +119,7 @@ function renderProjectTile(project) {
 }
 
 function renderFeed(slug) {
-  const feedProjects = orderedFeedProjects();
+  const feedProjects = projects;
   const startIndex = Math.max(0, feedProjects.findIndex((project) => project.slug === slug));
   const selected = feedProjects[startIndex];
 
@@ -136,21 +136,6 @@ function renderFeed(slug) {
     </div>
   `;
   observeEmbeds();
-}
-
-function orderedFeedProjects() {
-  const radioSlug = "radio-morpheus-urvakan";
-  const ivanSlug = "ivan-dorn-tic-tac";
-  const feedProjects = projects.filter((project) => project.slug !== radioSlug);
-  const radioProject = projects.find((project) => project.slug === radioSlug);
-  const ivanIndex = feedProjects.findIndex((project) => project.slug === ivanSlug);
-
-  if (!radioProject || ivanIndex < 0) {
-    return projects;
-  }
-
-  feedProjects.splice(ivanIndex, 0, radioProject);
-  return feedProjects;
 }
 
 function renderProjectSection(project) {

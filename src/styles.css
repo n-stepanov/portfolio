@@ -271,12 +271,7 @@ main {
 
   .project-tile:has(> a[href="/projects/dreams-of-kolya-schizoph"]) {
     grid-column: 8 / span 5;
-    grid-row: 13 / span 2;
-  }
-
-  .project-tile:has(> a[href="/projects/radio-morpheus-urvakan"]) {
-    grid-column: 8 / span 5;
-    grid-row: 15 / span 2;
+    grid-row: 13 / span 4;
   }
 
   .project-tile:has(> a[href="/projects/ekonika-yuliawave"]) {
@@ -285,22 +280,27 @@ main {
   }
 
   .project-tile:has(> a[href="/projects/cabaret-sonnenraum"]) {
-    grid-column: 4 / span 3;
+    grid-column: 4 / span 4;
     grid-row: 17 / span 4;
   }
 
   .project-tile:has(> a[href="/projects/lesyanebo-hopeless-romantics"]) {
-    grid-column: 7 / span 3;
-    grid-row: 17 / span 4;
-  }
-
-  .project-tile:has(> a[href="/projects/ivan-dorn-tic-tac"]) {
-    grid-column: 10 / span 3;
+    grid-column: 8 / span 5;
     grid-row: 17 / span 4;
   }
 
   .project-tile:has(> a[href="/projects/impyrean-tiflis"]) {
-    grid-column: 1 / span 6;
+    grid-column: 1 / span 5;
+    grid-row: 21 / span 4;
+  }
+
+  .project-tile:has(> a[href="/projects/ivan-dorn-tic-tac"]) {
+    grid-column: 6 / span 3;
+    grid-row: 21 / span 4;
+  }
+
+  .project-tile:has(> a[href="/projects/radio-morpheus-urvakan"]) {
+    grid-column: 9 / span 4;
     grid-row: 21 / span 4;
   }
 
@@ -420,16 +420,27 @@ main {
   scroll-margin-top: calc(var(--header-height) + 18px);
 }
 
-/* Projects with supporting video after their description retain the same media styling. */
-.feed-project.media-after-info {
-  grid-template-columns: minmax(0, 1fr);
-  max-width: 1100px;
-  min-height: 0;
-}
+/* Keep the standard desktop media/info columns; place supporting media below the primary video. */
+@media (min-width: 981px) {
+  .feed-project.media-after-info {
+    row-gap: 8px;
+    align-content: start;
+  }
 
-.feed-project.media-after-info .project-info {
-  position: static;
-  max-width: 720px;
+  .feed-project.media-after-info > .media-stack:first-child {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .feed-project.media-after-info > .project-info {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .feed-project.media-after-info > .secondary-media {
+    grid-column: 1;
+    grid-row: 2;
+  }
 }
 
 .media-stack {

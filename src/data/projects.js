@@ -151,17 +151,6 @@ export const projects = [
     grid: "portrait"
   },
   {
-    slug: "radio-morpheus-urvakan",
-    title: "Radio Morpheus x Urvakan — Elektricheskaya Sobaka",
-    project: "Radio Morpheus x Urvakan",
-    performance: "Elektricheskaya Sobaka - Live Performance",
-    role: "Performer - Broadcast Engineer - Sound Engineer",
-    description: "Live performance by Elektricheskaya Sobaka for Urvakan Festival and Radio Morpheus.",
-    media: [{ provider: "youtube", url: "https://www.youtube.com/live/oMZ0lcYYAwQ?si=9IEhMOreQ8CCwAf", id: "oMZ0lcYYAwQ" }],
-    thumbnail: "https://img.youtube.com/vi/oMZ0lcYYAwQ/maxresdefault.jpg",
-    grid: "medium-landscape"
-  },
-  {
     slug: "ekonika-yuliawave",
     title: "EKONIKA x YULIAWAVE",
     client: "EKONIKA",
@@ -193,22 +182,6 @@ export const projects = [
     grid: "small-landscape"
   },
   {
-    slug: "ivan-dorn-tic-tac",
-    title: "Ivan Dorn — Tic Tac",
-    officialTitle: "НЕЖНЫЙ ВОЛОСАТЫЙ ПАНК",
-    role: "Sound Design",
-    media: [
-      {
-        provider: "youtube",
-        url: "https://youtu.be/SqT8y-qdbvE",
-        id: "SqT8y-qdbvE",
-        externalOnly: true
-      }
-    ],
-    thumbnail: "https://img.youtube.com/vi/SqT8y-qdbvE/hqdefault.jpg",
-    grid: "square"
-  },
-  {
     slug: "impyrean-tiflis",
     title: "Impyrean Tiflis",
     role: "Musician / Live Performance",
@@ -225,6 +198,33 @@ export const projects = [
     mediaAfterInfo: true,
     links: [{ label: "Project — Alinna Tikhonova", url: "https://alinnatikhonova.xyz/works/impyrean-tiflis" }],
     grid: "wide"
+  },
+  {
+    slug: "ivan-dorn-tic-tac",
+    title: "Ivan Dorn — Tic Tac",
+    officialTitle: "НЕЖНЫЙ ВОЛОСАТЫЙ ПАНК",
+    role: "Sound Design",
+    media: [
+      {
+        provider: "youtube",
+        url: "https://youtu.be/SqT8y-qdbvE",
+        id: "SqT8y-qdbvE",
+        externalOnly: true
+      }
+    ],
+    thumbnail: "https://img.youtube.com/vi/SqT8y-qdbvE/hqdefault.jpg",
+    grid: "square"
+  },
+  {
+    slug: "radio-morpheus-urvakan",
+    title: "Radio Morpheus x Urvakan — Elektricheskaya Sobaka",
+    project: "Radio Morpheus x Urvakan",
+    performance: "Elektricheskaya Sobaka - Live Performance",
+    role: "Performer - Broadcast Engineer - Sound Engineer",
+    description: "Live performance by Elektricheskaya Sobaka for Urvakan Festival and Radio Morpheus.",
+    media: [{ provider: "youtube", url: "https://www.youtube.com/live/oMZ0lcYYAwQ?si=9IEhMOreQ8CCwAf", id: "oMZ0lcYYAwQ" }],
+    thumbnail: "https://img.youtube.com/vi/oMZ0lcYYAwQ/maxresdefault.jpg",
+    grid: "medium-landscape"
   }
 ];
 
