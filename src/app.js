@@ -67,9 +67,9 @@ function projectFields(project) {
   return rows.filter(([, value]) => value);
 }
 
-function poster(project) {
-  if (project.thumbnail) {
-    return `<img loading="lazy" src="${escapeHtml(project.thumbnail)}" alt="${escapeHtml(project.title)} thumbnail" data-fallback-title="${escapeHtml(project.title)}" />`;
+function poster(project, thumbnail = project.thumbnail) {
+  if (thumbnail) {
+    return `<img loading="lazy" src="${escapeHtml(thumbnail)}" alt="${escapeHtml(project.title)} thumbnail" data-fallback-title="${escapeHtml(project.title)}" />`;
   }
   return `<div class="poster-fallback" aria-hidden="true">${escapeHtml(project.title)}</div>`;
 }
@@ -154,10 +154,12 @@ function orderedFeedProjects() {
 }
 
 function renderProjectSection(project) {
+  const splitMedia = project.mediaAfterInfo && project.media.length > 1;
+  const primaryMedia = splitMedia ? project.media.slice(0, 1) : project.media;
   return `
-    <section class="feed-project" id="${project.slug}" aria-labelledby="${project.slug}-title">
+    <section class="feed-project${splitMedia ? " media-after-info" : ""}" id="${project.slug}" aria-labelledby="${project.slug}-title">
       <div class="media-stack">
-        ${project.media.map((media, index) => renderMedia(project, media, index)).join("")}
+        ${primaryMedia.map((media, index) => renderMedia(project, media, index)).join("")}
       </div>
       <div class="project-info">
         <h1 id="${project.slug}-title">${escapeHtml(project.title)}</h1>
@@ -175,6 +177,7 @@ function renderProjectSection(project) {
         ${project.note ? `<p class="description">${escapeHtml(project.note)}</p>` : ""}
         ${project.links ? renderLinks(project.links) : ""}
       </div>
+      ${splitMedia ? `<div class="media-stack secondary-media">${project.media.slice(1).map((media, index) => renderMedia(project, media, index + 1)).join("")}</div>` : ""}
     </section>
   `;
 }
@@ -223,7 +226,7 @@ function renderMedia(project, media, index) {
       data-url="${escapeHtml(media.url)}"
       data-embed-url="${escapeHtml(media.embedUrl || "")}"
       data-title="${escapeHtml(label)}">
-      ${poster(project)}
+      ${poster(project, media.thumbnail || project.thumbnail)}
       <span class="play-label">Play ${escapeHtml(label)}</span>
     </button>
   `;

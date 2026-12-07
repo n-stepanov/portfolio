@@ -207,6 +207,24 @@ export const projects = [
     ],
     thumbnail: "https://img.youtube.com/vi/SqT8y-qdbvE/hqdefault.jpg",
     grid: "square"
+  },
+  {
+    slug: "impyrean-tiflis",
+    title: "Impyrean Tiflis",
+    role: "Musician / Live Performance",
+    collaboration: "Alinna Tikhonova & Ilya Duganov",
+    format: "Audiovisual performance — Synthposium, Moscow, 2018",
+    description:
+      "Created for Synthposium in Moscow in 2018, Impyrean Tiflis is a live audiovisual performance by Alinna Tikhonova in collaboration with Schizoph (NIc Śtø) and Ilya Duganov.\n\n" +
+      "The performance brought together custom GLSL shaders, a purpose-built software synthesizer, live drums and real-time visual systems developed in TouchDesigner and Max/MSP, exploring the interplay of generative sound and algorithmic imagery.",
+    media: [
+      { provider: "vimeo", url: "https://vimeo.com/327080326", id: "327080326", label: "Synthposium 2018" },
+      { provider: "vimeo", url: "https://vimeo.com/327068055", id: "327068055", label: "Impyrean Tiflis", thumbnail: "https://i.vimeocdn.com/video/771242605-ba6f5d1d26cf6bf3480a10aaa53b8278a57a3356440763f1462b83b824fbd1c6-d_640?region=us" }
+    ],
+    thumbnail: "https://i.vimeocdn.com/video/771257996-a1e54699382d3e04dca81798df1cca9bce59985f4569fa4459505cedcdd16f9c-d_640?region=us",
+    mediaAfterInfo: true,
+    links: [{ label: "Project — Alinna Tikhonova", url: "https://alinnatikhonova.xyz/works/impyrean-tiflis" }],
+    grid: "wide"
   }
 ];
 
